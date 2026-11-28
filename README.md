@@ -1,7 +1,7 @@
-===========================================================================================
+
 🤖 Agentic AI - Data Agent
 A sophisticated multi-agent system for intelligent data processing and analysis using LangGraph. This project demonstrates a complete implementation of an agentic architecture with specialized sub-agents for SQL operations and ETL workflows.
-===========================================================================================
+
 📋 Table of Contents
 Overview
 Architecture
@@ -14,7 +14,7 @@ Data Models
 Examples
 Troubleshooting
 Performance considerations 
-===========================================================================================
+
 🎯 Overview
 Agentic AI Data Agent is an intelligent system that processes natural language queries and routes them to specialized agents for execution. The main agent acts as an intelligent router that understands user intent and delegates tasks to either the SQL Analyst Agent (for database queries) or the ETL Analyst Agent (for data extraction and transformation operations).
 
@@ -25,7 +25,7 @@ This project showcases modern AI engineering practices including:
 -Tool-based agent architecture
 -Dynamic LLM selection based on task complexity
 -Providing context to LLM for query generation
-===========================================================================================
+
 🏗️ Architecture
 The system follows a hierarchical agent architecture:
 
@@ -48,15 +48,15 @@ The system follows a hierarchical agent architecture:
          ├─► Safety Validation   
          ├─► Query Execution     
          └─► Answer Generation   
-===========================================================================================
+
 📦 Prerequisites
-===========================================================================================
+
 Python 3.12+
 PostgreSQL database (for SQL operations)
 API keys for LLM providers (Claude and/or OpenAI)
-===========================================================================================
+
 Virtual environment (recommended)
-===========================================================================================
+
 🚀 Installation
 1. Clone and Setup Project
 cd Data_Agent
@@ -85,7 +85,7 @@ python-dotenv: Environment configuration
 
 3. Environment Configuration
 Create a .env file in the root directory:
-===========================================================================================
+
 # Database Configuration
 host=localhost
 port=5432
